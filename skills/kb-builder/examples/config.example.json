@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "name": "示例外部研究资料池",
+      "id": "example-research-pool",
+      "root": "/path/to/external-readonly-markdown-notes"
+    }
+  ],
+  "语义检索": {
+    "启用": false,
+    "空闲分钟": 30,
+    "首问等待秒": 0
+  }
+}

@@ -1,0 +1,10 @@
+_系统/查询日志.jsonl
+_系统/缓存/
+_系统/体检报告.md
+.obsidian/workspace*.json
+原件/RAW/
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
